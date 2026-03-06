@@ -165,10 +165,10 @@ VALUES
 
 
 SELECT 
-o.OrderId,
-u.FirstName,
-p.Name,
-oi.Quantity
+o.OrderId,------------- from ordertable 
+u.FirstName,-----------from usertable 
+p.Name,-----------------from product table
+oi.Quantity ---------------from orderitem table 
 FROM Orders o
 JOIN Users u ON o.UserId = u.ID
 JOIN OrderItems oi ON o.OrderId = oi.OrderId
